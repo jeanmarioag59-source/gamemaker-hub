@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">GameMaker Hub</string>
+    <string name="hub_subtitle">Crea, publica y juega niveles 2D</string>
+    <string name="tab_explore">Explorar</string>
+    <string name="tab_create">Crear</string>
+
+    <string name="auth_welcome_title">Bienvenido a GameMaker Hub</string>
+    <string name="auth_welcome_desc">Inicia sesión con Google para diseñar tus propios niveles de plataformas, guardarlos en la nube y superar cada reto.</string>
+    <string name="auth_sign_in_google">Iniciar sesión con Google</string>
+    <string name="auth_sign_out">Cerrar sesión</string>
+
+    <string name="explore_featured_section">Niveles del Creador</string>
+    <string name="explore_my_levels_section">Mis Niveles Publicados</string>
+    <string name="explore_empty_title">Aún no has creado niveles</string>
+    <string name="explore_empty_desc">Ve a la pestaña Crear para diseñar tu primer mundo de bloques, lava y metas.</string>
+    <string name="explore_error_retry">Reintentar</string>
+    <string name="explore_author_prefix">Creado por: %1$s</string>
+    <string name="explore_play_action">Jugar</string>
+    <string name="explore_edit_action">Editar</string>
+    <string name="explore_delete_action">Eliminar</string>
+    <string name="explore_delete_confirm_title">¿Eliminar nivel?</string>
+    <string name="explore_delete_confirm_msg">Esta acción eliminará \"%1$s\" de tu cuenta permanentemente.</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_confirm">Confirmar</string>
+
+    <string name="create_title">Crear Nuevo Juego</string>
+    <string name="create_edit_title">Editar Nivel</string>
+    <string name="create_name_label">Nombre de tu juego</string>
+    <string name="create_name_placeholder">Ej. Aventura Neón...</string>
+    <string name="tool_block">Bloque</string>
+    <string name="tool_lava">Lava</string>
+    <string name="tool_goal">Meta</string>
+    <string name="tool_erase">Borrar</string>
+    <string name="tool_clear">Limpiar</string>
+    <string name="create_publish_button">Publicar en mi App</string>
+    <string name="create_update_button">Guardar cambios</string>
+    <string name="create_error_no_tiles">Pon al menos un bloque o meta en el mapa.</string>
+    <string name="create_saved_success">¡Juego guardado y listo para jugar!</string>
+
+    <string name="play_control_left">Izq</string>
+    <string name="play_control_jump">Saltar</string>
+    <string name="play_control_right">Der</string>
+    <string name="play_exit">Salir del juego</string>
+    <string name="play_restart">Reiniciar</string>
+    <string name="play_win_title">¡Ganaste el nivel!</string>
+    <string name="play_win_subtitle">Alcanzaste la meta en %1$s s (%2$d intentos)</string>
+    <string name="play_replay">Volver a jugar</string>
+    <string name="play_attempts_label">Intentos: %1$d</string>
+</resources>

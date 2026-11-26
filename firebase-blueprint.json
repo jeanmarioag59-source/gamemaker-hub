@@ -1,0 +1,86 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated player and level creator profile.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the user."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Creator display name (1 to 50 characters)."
+        },
+        "totalWins": {
+          "type": "integer",
+          "description": "Cumulative number of levels beaten."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["userId", "displayName", "totalWins", "createdAt", "updatedAt"]
+    },
+    "GameLevel": {
+      "title": "GameLevel",
+      "description": "User-created 2D platformer level on an 8x8 grid.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the level creator."
+        },
+        "name": {
+          "type": "string",
+          "description": "Level title (1 to 50 characters)."
+        },
+        "authorName": {
+          "type": "string",
+          "description": "Creator display name (1 to 40 characters)."
+        },
+        "tiles": {
+          "type": "array",
+          "description": "Bounded list of 1 to 64 tile objects {x, y, type}."
+        },
+        "playsCount": {
+          "type": "integer",
+          "description": "Total times this level has been played."
+        },
+        "winsCount": {
+          "type": "integer",
+          "description": "Total times this level has been beaten."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["userId", "name", "authorName", "tiles", "playsCount", "winsCount", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Per-user profile document storing creator name and total wins."
+    },
+    "/users/{userId}/levels/{levelId}": {
+      "schema": { "$ref": "#/entities/GameLevel" },
+      "description": "User-authored 2D platformer levels isolated under the creator's UID."
+    }
+  }
+}

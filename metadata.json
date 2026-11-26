@@ -1,0 +1,6 @@
+{
+  "name": "GameMaker Hub",
+  "description": "Plataforma para crear, publicar y jugar niveles de plataformas en 2D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
